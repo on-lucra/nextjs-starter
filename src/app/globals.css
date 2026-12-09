@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "@relative/design/fonts.css";
+@import "@relative/design/icons.css";
+
+@theme {
+  --font-sans: var(--font-relative-grotesque), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-relative-serif), ui-serif, Georgia, serif;
+  --font-mono: var(--font-relative-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --surface-canvas: #fdfdfd;
+  --surface-card: #ffffff;
+  --surface-neutral: #f2f3f5;
+  --ink-primary: #0e1217;
+  --ink-muted: #636a72;
+  --line-subtle: rgb(14 18 23 / 0.11);
+}
+
+body {
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
